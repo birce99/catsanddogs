@@ -1,0 +1,39 @@
+# --- Data ---
+data/
+datasets/
+*.csv
+*.zip
+
+# --- Trained models / weights ---
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+
+# --- Kaggle credentials ---
+kaggle.json
+.kaggle/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+venv/
+env/
+.venv/
+
+# --- Jupyter ---
+*.ipynb_checkpoints
+
+# --- OS / editor junk ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Environment / secrets ---
+.env
+test_images/
